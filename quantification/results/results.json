@@ -1,0 +1,4649 @@
+{
+  "limits": {
+    "1": [
+      5.0,
+      40.0
+    ],
+    "2": [
+      6.5,
+      45.0
+    ],
+    "3": [
+      6.0,
+      40.0
+    ],
+    "4": [
+      5.0,
+      45.0
+    ]
+  },
+  "profiles": [
+    {
+      "knife": 1,
+      "source": "data/DSC_1970_profile_knife1_linear_gauss7.csv",
+      "mode": "linear",
+      "nominal_start": 5.0,
+      "nominal_end": 40.0,
+      "first_sample": 5.066559888586473,
+      "last_sample": 39.953443692853334,
+      "samples": 483,
+      "mean": 22.64182131283103,
+      "threshold30": 29.43436770668034,
+      "threshold40": 31.69854983796344,
+      "local_maxima": 49
+    },
+    {
+      "knife": 2,
+      "source": "data/DSC_1975_profile_knife2_linear_gauss7.csv",
+      "mode": "linear",
+      "nominal_start": 6.5,
+      "nominal_end": 45.0,
+      "first_sample": 6.513002481174601,
+      "last_sample": 44.939717120104746,
+      "samples": 532,
+      "mean": 31.58220063285753,
+      "threshold30": 41.05686082271479,
+      "threshold40": 44.215080886000536,
+      "local_maxima": 36
+    },
+    {
+      "knife": 3,
+      "source": "data/DSC_1977_profile_knife3_window_gauss7.csv",
+      "mode": "window",
+      "nominal_start": 6.0,
+      "nominal_end": 40.0,
+      "first_sample": 6.0045463513033335,
+      "last_sample": 39.933850432764345,
+      "samples": 470,
+      "mean": 37.98599343386445,
+      "threshold30": 49.381791464023784,
+      "threshold40": 53.18039080741023,
+      "local_maxima": 33
+    },
+    {
+      "knife": 4,
+      "source": "data/DSC_1979_profile_knife4_linear_gauss7.csv",
+      "mode": "linear",
+      "nominal_start": 5.0,
+      "nominal_end": 45.0,
+      "first_sample": 5.065281698299259,
+      "last_sample": 44.93628478062628,
+      "samples": 552,
+      "mean": 28.30187279267298,
+      "threshold30": 36.79243463047488,
+      "threshold40": 39.62262190974217,
+      "local_maxima": 34
+    }
+  ],
+  "per_knife": [
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "mean": 22.64182131283103,
+      "height_threshold": 29.43436770668034,
+      "above_height_count": 20,
+      "separate_peak_count": 18,
+      "micro_total": 13,
+      "micro_matched": 11,
+      "micro_unmatched": 2,
+      "micro_matched_percent": 84.61538461538461,
+      "tactile_total": 6,
+      "tactile_matched": 6,
+      "tactile_unmatched": 0,
+      "tactile_matched_percent": 100.0,
+      "peaks_without_micro": 5,
+      "peaks_without_micro_percent": 27.77777777777778,
+      "boundary_width_count": 0
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "mean": 22.64182131283103,
+      "height_threshold": 31.69854983796344,
+      "above_height_count": 18,
+      "separate_peak_count": 16,
+      "micro_total": 13,
+      "micro_matched": 11,
+      "micro_unmatched": 2,
+      "micro_matched_percent": 84.61538461538461,
+      "tactile_total": 6,
+      "tactile_matched": 6,
+      "tactile_unmatched": 0,
+      "tactile_matched_percent": 100.0,
+      "peaks_without_micro": 5,
+      "peaks_without_micro_percent": 31.25,
+      "boundary_width_count": 0
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "mean": 31.58220063285753,
+      "height_threshold": 41.05686082271479,
+      "above_height_count": 15,
+      "separate_peak_count": 11,
+      "micro_total": 10,
+      "micro_matched": 8,
+      "micro_unmatched": 2,
+      "micro_matched_percent": 80.0,
+      "tactile_total": 5,
+      "tactile_matched": 4,
+      "tactile_unmatched": 1,
+      "tactile_matched_percent": 80.0,
+      "peaks_without_micro": 3,
+      "peaks_without_micro_percent": 27.272727272727273,
+      "boundary_width_count": 0
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "mean": 31.58220063285753,
+      "height_threshold": 44.215080886000536,
+      "above_height_count": 15,
+      "separate_peak_count": 11,
+      "micro_total": 10,
+      "micro_matched": 8,
+      "micro_unmatched": 2,
+      "micro_matched_percent": 80.0,
+      "tactile_total": 5,
+      "tactile_matched": 4,
+      "tactile_unmatched": 1,
+      "tactile_matched_percent": 80.0,
+      "peaks_without_micro": 3,
+      "peaks_without_micro_percent": 27.272727272727273,
+      "boundary_width_count": 0
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "mean": 37.98599343386445,
+      "height_threshold": 49.381791464023784,
+      "above_height_count": 18,
+      "separate_peak_count": 16,
+      "micro_total": 11,
+      "micro_matched": 8,
+      "micro_unmatched": 3,
+      "micro_matched_percent": 72.72727272727273,
+      "tactile_total": 5,
+      "tactile_matched": 4,
+      "tactile_unmatched": 1,
+      "tactile_matched_percent": 80.0,
+      "peaks_without_micro": 6,
+      "peaks_without_micro_percent": 37.5,
+      "boundary_width_count": 0
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "mean": 37.98599343386445,
+      "height_threshold": 53.18039080741023,
+      "above_height_count": 15,
+      "separate_peak_count": 13,
+      "micro_total": 11,
+      "micro_matched": 5,
+      "micro_unmatched": 6,
+      "micro_matched_percent": 45.45454545454545,
+      "tactile_total": 5,
+      "tactile_matched": 3,
+      "tactile_unmatched": 2,
+      "tactile_matched_percent": 60.0,
+      "peaks_without_micro": 6,
+      "peaks_without_micro_percent": 46.15384615384615,
+      "boundary_width_count": 0
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "mean": 28.30187279267298,
+      "height_threshold": 36.79243463047488,
+      "above_height_count": 17,
+      "separate_peak_count": 16,
+      "micro_total": 12,
+      "micro_matched": 9,
+      "micro_unmatched": 3,
+      "micro_matched_percent": 75.0,
+      "tactile_total": 5,
+      "tactile_matched": 3,
+      "tactile_unmatched": 2,
+      "tactile_matched_percent": 60.0,
+      "peaks_without_micro": 6,
+      "peaks_without_micro_percent": 37.5,
+      "boundary_width_count": 0
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "mean": 28.30187279267298,
+      "height_threshold": 39.62262190974217,
+      "above_height_count": 16,
+      "separate_peak_count": 15,
+      "micro_total": 12,
+      "micro_matched": 9,
+      "micro_unmatched": 3,
+      "micro_matched_percent": 75.0,
+      "tactile_total": 5,
+      "tactile_matched": 3,
+      "tactile_unmatched": 2,
+      "tactile_matched_percent": 60.0,
+      "peaks_without_micro": 5,
+      "peaks_without_micro_percent": 33.333333333333336,
+      "boundary_width_count": 0
+    }
+  ],
+  "totals": [
+    {
+      "height_percent": 30,
+      "above_height_count": 70,
+      "separate_peak_count": 61,
+      "micro_total": 46,
+      "micro_matched": 36,
+      "micro_unmatched": 10,
+      "tactile_total": 21,
+      "tactile_matched": 17,
+      "tactile_unmatched": 4,
+      "peaks_without_micro": 20,
+      "boundary_width_count": 0,
+      "micro_matched_percent": 78.26086956521739,
+      "micro_unmatched_percent": 21.73913043478261,
+      "tactile_matched_percent": 80.95238095238095,
+      "tactile_unmatched_percent": 19.047619047619047,
+      "peaks_without_micro_percent": 32.78688524590164
+    },
+    {
+      "height_percent": 40,
+      "above_height_count": 64,
+      "separate_peak_count": 55,
+      "micro_total": 46,
+      "micro_matched": 33,
+      "micro_unmatched": 13,
+      "tactile_total": 21,
+      "tactile_matched": 16,
+      "tactile_unmatched": 5,
+      "peaks_without_micro": 19,
+      "boundary_width_count": 0,
+      "micro_matched_percent": 71.73913043478261,
+      "micro_unmatched_percent": 28.26086956521739,
+      "tactile_matched_percent": 76.19047619047619,
+      "tactile_unmatched_percent": 23.80952380952381,
+      "peaks_without_micro_percent": 34.54545454545455
+    }
+  ],
+  "peaks": [
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "peak_x": 6.152251293283574,
+      "peak_height": 73.65990139116553,
+      "threshold": 29.43436770668034,
+      "members_x": [
+        6.152251293283574
+      ],
+      "raw70_left": 6.0039615138949385,
+      "raw70_right": 6.264784687178405,
+      "valley_limited_left": 6.0039615138949385,
+      "valley_limited_right": 6.264784687178405,
+      "limited_width": 0.26082317328346694,
+      "match_left": 5.5039615138949385,
+      "match_right": 6.764784687178405,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "peak_x": 6.586527855162415,
+      "peak_height": 59.15559653699506,
+      "threshold": 29.43436770668034,
+      "members_x": [
+        6.586527855162415
+      ],
+      "raw70_left": 6.380255933817416,
+      "raw70_right": 6.95571334724089,
+      "valley_limited_left": 6.380255933817416,
+      "valley_limited_right": 6.95571334724089,
+      "limited_width": 0.5754574134234733,
+      "match_left": 5.880255933817416,
+      "match_right": 7.45571334724089,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "peak_x": 7.672219259859516,
+      "peak_height": 30.70265898856809,
+      "threshold": 29.43436770668034,
+      "members_x": [
+        7.672219259859516
+      ],
+      "raw70_left": 7.447077161456498,
+      "raw70_right": 7.871352818713949,
+      "valley_limited_left": 7.447077161456498,
+      "valley_limited_right": 7.871352818713949,
+      "limited_width": 0.42427565725745087,
+      "match_left": 6.947077161456498,
+      "match_right": 8.371352818713948,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "peak_x": 10.495016912071979,
+      "peak_height": 56.2691980506778,
+      "threshold": 29.43436770668034,
+      "members_x": [
+        10.133119777172945,
+        10.495016912071979
+      ],
+      "raw70_left": 10.283947313007257,
+      "raw70_right": 10.633999242046118,
+      "valley_limited_left": 10.283947313007257,
+      "valley_limited_right": 10.633999242046118,
+      "limited_width": 0.3500519290388606,
+      "match_left": 9.783947313007257,
+      "match_right": 11.133999242046118,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "peak_x": 11.653087743748888,
+      "peak_height": 103.94434532936447,
+      "threshold": 29.43436770668034,
+      "members_x": [
+        11.653087743748888
+      ],
+      "raw70_left": 11.523389871229961,
+      "raw70_right": 11.773650243744038,
+      "valley_limited_left": 11.523389871229961,
+      "valley_limited_right": 11.773650243744038,
+      "limited_width": 0.2502603725140773,
+      "match_left": 11.023389871229961,
+      "match_right": 12.273650243744038,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "peak_x": 13.245435137304636,
+      "peak_height": 51.222904821953875,
+      "threshold": 29.43436770668034,
+      "members_x": [
+        13.245435137304636
+      ],
+      "raw70_left": 13.137864836592533,
+      "raw70_right": 13.381068736048604,
+      "valley_limited_left": 13.137864836592533,
+      "valley_limited_right": 13.381068736048604,
+      "limited_width": 0.24320389945607168,
+      "match_left": 12.637864836592533,
+      "match_right": 13.881068736048604,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "peak_x": 13.752091126163283,
+      "peak_height": 39.78040100723183,
+      "threshold": 29.43436770668034,
+      "members_x": [
+        13.752091126163283
+      ],
+      "raw70_left": 13.550457473891116,
+      "raw70_right": 14.648508803868744,
+      "valley_limited_left": 13.550457473891116,
+      "valley_limited_right": 14.113988261062316,
+      "limited_width": 0.5635307871711994,
+      "match_left": 13.050457473891116,
+      "match_right": 14.613988261062316,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": true
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "peak_x": 14.403505968981543,
+      "peak_height": 56.901705522724114,
+      "threshold": 29.43436770668034,
+      "members_x": [
+        14.403505968981543
+      ],
+      "raw70_left": 14.2264676194659,
+      "raw70_right": 14.536315881209626,
+      "valley_limited_left": 14.2264676194659,
+      "valley_limited_right": 14.536315881209626,
+      "limited_width": 0.30984826174372593,
+      "match_left": 13.7264676194659,
+      "match_right": 15.036315881209626,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "peak_x": 17.443441902133426,
+      "peak_height": 36.109719823184435,
+      "threshold": 29.43436770668034,
+      "members_x": [
+        17.443441902133426
+      ],
+      "raw70_left": 17.287062065187488,
+      "raw70_right": 17.547138713583667,
+      "valley_limited_left": 17.287062065187488,
+      "valley_limited_right": 17.547138713583667,
+      "limited_width": 0.26007664839617917,
+      "match_left": 16.787062065187488,
+      "match_right": 18.047138713583667,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "peak_x": 21.930966374881447,
+      "peak_height": 110.273355430599,
+      "threshold": 29.43436770668034,
+      "members_x": [
+        21.930966374881447
+      ],
+      "raw70_left": 21.753826156333684,
+      "raw70_right": 22.09585573361339,
+      "valley_limited_left": 21.753826156333684,
+      "valley_limited_right": 22.09585573361339,
+      "limited_width": 0.34202957727970684,
+      "match_left": 21.253826156333684,
+      "match_right": 22.59585573361339,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "peak_x": 23.88521090333623,
+      "peak_height": 55.73650974785954,
+      "threshold": 29.43436770668034,
+      "members_x": [
+        23.88521090333623
+      ],
+      "raw70_left": 23.72572575876844,
+      "raw70_right": 23.981170474420825,
+      "valley_limited_left": 23.72572575876844,
+      "valley_limited_right": 23.981170474420825,
+      "limited_width": 0.25544471565238425,
+      "match_left": 23.22572575876844,
+      "match_right": 24.481170474420825,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "peak_x": 25.694696577831397,
+      "peak_height": 53.772700772076064,
+      "threshold": 29.43436770668034,
+      "members_x": [
+        25.405178869912174,
+        25.694696577831397
+      ],
+      "raw70_left": 25.245746054266704,
+      "raw70_right": 25.86718479103856,
+      "valley_limited_left": 25.245746054266704,
+      "valley_limited_right": 25.86718479103856,
+      "limited_width": 0.6214387367718572,
+      "match_left": 24.745746054266704,
+      "match_right": 26.36718479103856,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "peak_x": 26.273731993669852,
+      "peak_height": 33.501503332612515,
+      "threshold": 29.43436770668034,
+      "members_x": [
+        26.273731993669852
+      ],
+      "raw70_left": 26.07520726479173,
+      "raw70_right": 26.36280648868453,
+      "valley_limited_left": 26.07520726479173,
+      "valley_limited_right": 26.36280648868453,
+      "limited_width": 0.28759922389280135,
+      "match_left": 25.57520726479173,
+      "match_right": 26.86280648868453,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "peak_x": 28.372735376084247,
+      "peak_height": 63.682300699097766,
+      "threshold": 29.43436770668034,
+      "members_x": [
+        28.372735376084247
+      ],
+      "raw70_left": 28.22468828372406,
+      "raw70_right": 28.516774852769405,
+      "valley_limited_left": 28.22468828372406,
+      "valley_limited_right": 28.516774852769405,
+      "limited_width": 0.29208656904534536,
+      "match_left": 27.72468828372406,
+      "match_right": 29.016774852769405,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "peak_x": 29.168909072862125,
+      "peak_height": 64.84195748208072,
+      "threshold": 29.43436770668034,
+      "members_x": [
+        29.168909072862125
+      ],
+      "raw70_left": 29.008229712048898,
+      "raw70_right": 29.350057202850696,
+      "valley_limited_left": 29.008229712048898,
+      "valley_limited_right": 29.350057202850696,
+      "limited_width": 0.34182749080179775,
+      "match_left": 28.508229712048898,
+      "match_right": 29.850057202850696,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "peak_x": 30.254600477559222,
+      "peak_height": 29.948749794193873,
+      "threshold": 29.43436770668034,
+      "members_x": [
+        30.254600477559222
+      ],
+      "raw70_left": 30.096660125175728,
+      "raw70_right": 31.034653957780833,
+      "valley_limited_left": 30.096660125175728,
+      "valley_limited_right": 31.034653957780833,
+      "limited_width": 0.9379938326051054,
+      "match_left": 29.596660125175728,
+      "match_right": 31.534653957780833,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "peak_x": 35.104022085206275,
+      "peak_height": 47.62817117183283,
+      "threshold": 29.43436770668034,
+      "members_x": [
+        35.104022085206275
+      ],
+      "raw70_left": 34.938952825602584,
+      "raw70_right": 35.241091607140866,
+      "valley_limited_left": 34.938952825602584,
+      "valley_limited_right": 35.241091607140866,
+      "limited_width": 0.30213878153828233,
+      "match_left": 34.438952825602584,
+      "match_right": 35.741091607140866,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "peak_x": 37.20302546762068,
+      "peak_height": 53.08418099336964,
+      "threshold": 29.43436770668034,
+      "members_x": [
+        37.20302546762068
+      ],
+      "raw70_left": 37.03161781438358,
+      "raw70_right": 37.40503689912757,
+      "valley_limited_left": 37.03161781438358,
+      "valley_limited_right": 37.40503689912757,
+      "limited_width": 0.3734190847439933,
+      "match_left": 36.53161781438358,
+      "match_right": 37.90503689912757,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "peak_x": 6.152251293283574,
+      "peak_height": 73.65990139116553,
+      "threshold": 31.69854983796344,
+      "members_x": [
+        6.152251293283574
+      ],
+      "raw70_left": 6.0039615138949385,
+      "raw70_right": 6.264784687178405,
+      "valley_limited_left": 6.0039615138949385,
+      "valley_limited_right": 6.264784687178405,
+      "limited_width": 0.26082317328346694,
+      "match_left": 5.5039615138949385,
+      "match_right": 6.764784687178405,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "peak_x": 6.586527855162415,
+      "peak_height": 59.15559653699506,
+      "threshold": 31.69854983796344,
+      "members_x": [
+        6.586527855162415
+      ],
+      "raw70_left": 6.380255933817416,
+      "raw70_right": 6.95571334724089,
+      "valley_limited_left": 6.380255933817416,
+      "valley_limited_right": 6.95571334724089,
+      "limited_width": 0.5754574134234733,
+      "match_left": 5.880255933817416,
+      "match_right": 7.45571334724089,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "peak_x": 10.495016912071979,
+      "peak_height": 56.2691980506778,
+      "threshold": 31.69854983796344,
+      "members_x": [
+        10.133119777172945,
+        10.495016912071979
+      ],
+      "raw70_left": 10.283947313007257,
+      "raw70_right": 10.633999242046118,
+      "valley_limited_left": 10.283947313007257,
+      "valley_limited_right": 10.633999242046118,
+      "limited_width": 0.3500519290388606,
+      "match_left": 9.783947313007257,
+      "match_right": 11.133999242046118,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "peak_x": 11.653087743748888,
+      "peak_height": 103.94434532936447,
+      "threshold": 31.69854983796344,
+      "members_x": [
+        11.653087743748888
+      ],
+      "raw70_left": 11.523389871229961,
+      "raw70_right": 11.773650243744038,
+      "valley_limited_left": 11.523389871229961,
+      "valley_limited_right": 11.773650243744038,
+      "limited_width": 0.2502603725140773,
+      "match_left": 11.023389871229961,
+      "match_right": 12.273650243744038,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "peak_x": 13.245435137304636,
+      "peak_height": 51.222904821953875,
+      "threshold": 31.69854983796344,
+      "members_x": [
+        13.245435137304636
+      ],
+      "raw70_left": 13.137864836592533,
+      "raw70_right": 13.381068736048604,
+      "valley_limited_left": 13.137864836592533,
+      "valley_limited_right": 13.381068736048604,
+      "limited_width": 0.24320389945607168,
+      "match_left": 12.637864836592533,
+      "match_right": 13.881068736048604,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "peak_x": 13.752091126163283,
+      "peak_height": 39.78040100723183,
+      "threshold": 31.69854983796344,
+      "members_x": [
+        13.752091126163283
+      ],
+      "raw70_left": 13.550457473891116,
+      "raw70_right": 14.648508803868744,
+      "valley_limited_left": 13.550457473891116,
+      "valley_limited_right": 14.113988261062316,
+      "limited_width": 0.5635307871711994,
+      "match_left": 13.050457473891116,
+      "match_right": 14.613988261062316,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": true
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "peak_x": 14.403505968981543,
+      "peak_height": 56.901705522724114,
+      "threshold": 31.69854983796344,
+      "members_x": [
+        14.403505968981543
+      ],
+      "raw70_left": 14.2264676194659,
+      "raw70_right": 14.536315881209626,
+      "valley_limited_left": 14.2264676194659,
+      "valley_limited_right": 14.536315881209626,
+      "limited_width": 0.30984826174372593,
+      "match_left": 13.7264676194659,
+      "match_right": 15.036315881209626,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "peak_x": 17.443441902133426,
+      "peak_height": 36.109719823184435,
+      "threshold": 31.69854983796344,
+      "members_x": [
+        17.443441902133426
+      ],
+      "raw70_left": 17.287062065187488,
+      "raw70_right": 17.547138713583667,
+      "valley_limited_left": 17.287062065187488,
+      "valley_limited_right": 17.547138713583667,
+      "limited_width": 0.26007664839617917,
+      "match_left": 16.787062065187488,
+      "match_right": 18.047138713583667,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "peak_x": 21.930966374881447,
+      "peak_height": 110.273355430599,
+      "threshold": 31.69854983796344,
+      "members_x": [
+        21.930966374881447
+      ],
+      "raw70_left": 21.753826156333684,
+      "raw70_right": 22.09585573361339,
+      "valley_limited_left": 21.753826156333684,
+      "valley_limited_right": 22.09585573361339,
+      "limited_width": 0.34202957727970684,
+      "match_left": 21.253826156333684,
+      "match_right": 22.59585573361339,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "peak_x": 23.88521090333623,
+      "peak_height": 55.73650974785954,
+      "threshold": 31.69854983796344,
+      "members_x": [
+        23.88521090333623
+      ],
+      "raw70_left": 23.72572575876844,
+      "raw70_right": 23.981170474420825,
+      "valley_limited_left": 23.72572575876844,
+      "valley_limited_right": 23.981170474420825,
+      "limited_width": 0.25544471565238425,
+      "match_left": 23.22572575876844,
+      "match_right": 24.481170474420825,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "peak_x": 25.694696577831397,
+      "peak_height": 53.772700772076064,
+      "threshold": 31.69854983796344,
+      "members_x": [
+        25.405178869912174,
+        25.694696577831397
+      ],
+      "raw70_left": 25.245746054266704,
+      "raw70_right": 25.86718479103856,
+      "valley_limited_left": 25.245746054266704,
+      "valley_limited_right": 25.86718479103856,
+      "limited_width": 0.6214387367718572,
+      "match_left": 24.745746054266704,
+      "match_right": 26.36718479103856,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "peak_x": 26.273731993669852,
+      "peak_height": 33.501503332612515,
+      "threshold": 31.69854983796344,
+      "members_x": [
+        26.273731993669852
+      ],
+      "raw70_left": 26.07520726479173,
+      "raw70_right": 26.36280648868453,
+      "valley_limited_left": 26.07520726479173,
+      "valley_limited_right": 26.36280648868453,
+      "limited_width": 0.28759922389280135,
+      "match_left": 25.57520726479173,
+      "match_right": 26.86280648868453,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "peak_x": 28.372735376084247,
+      "peak_height": 63.682300699097766,
+      "threshold": 31.69854983796344,
+      "members_x": [
+        28.372735376084247
+      ],
+      "raw70_left": 28.22468828372406,
+      "raw70_right": 28.516774852769405,
+      "valley_limited_left": 28.22468828372406,
+      "valley_limited_right": 28.516774852769405,
+      "limited_width": 0.29208656904534536,
+      "match_left": 27.72468828372406,
+      "match_right": 29.016774852769405,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "peak_x": 29.168909072862125,
+      "peak_height": 64.84195748208072,
+      "threshold": 31.69854983796344,
+      "members_x": [
+        29.168909072862125
+      ],
+      "raw70_left": 29.008229712048898,
+      "raw70_right": 29.350057202850696,
+      "valley_limited_left": 29.008229712048898,
+      "valley_limited_right": 29.350057202850696,
+      "limited_width": 0.34182749080179775,
+      "match_left": 28.508229712048898,
+      "match_right": 29.850057202850696,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "peak_x": 35.104022085206275,
+      "peak_height": 47.62817117183283,
+      "threshold": 31.69854983796344,
+      "members_x": [
+        35.104022085206275
+      ],
+      "raw70_left": 34.938952825602584,
+      "raw70_right": 35.241091607140866,
+      "valley_limited_left": 34.938952825602584,
+      "valley_limited_right": 35.241091607140866,
+      "limited_width": 0.30213878153828233,
+      "match_left": 34.438952825602584,
+      "match_right": 35.741091607140866,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "peak_x": 37.20302546762068,
+      "peak_height": 53.08418099336964,
+      "threshold": 31.69854983796344,
+      "members_x": [
+        37.20302546762068
+      ],
+      "raw70_left": 37.03161781438358,
+      "raw70_right": 37.40503689912757,
+      "valley_limited_left": 37.03161781438358,
+      "valley_limited_right": 37.40503689912757,
+      "limited_width": 0.3734190847439933,
+      "match_left": 36.53161781438358,
+      "match_right": 37.90503689912757,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "peak_x": 9.190570167879713,
+      "peak_height": 127.27896486225856,
+      "threshold": 41.05686082271479,
+      "members_x": [
+        9.190570167879713
+      ],
+      "raw70_left": 8.9312470381243,
+      "raw70_right": 9.38765497206938,
+      "valley_limited_left": 8.9312470381243,
+      "valley_limited_right": 9.38765497206938,
+      "limited_width": 0.45640793394507995,
+      "match_left": 8.4312470381243,
+      "match_right": 9.88765497206938,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "peak_x": 10.058970498702994,
+      "peak_height": 92.30641509492753,
+      "threshold": 41.05686082271479,
+      "members_x": [
+        10.058970498702994,
+        10.565537358349907
+      ],
+      "raw70_left": 9.83202129218978,
+      "raw70_right": 10.306100811075998,
+      "valley_limited_left": 9.83202129218978,
+      "valley_limited_right": 10.306100811075998,
+      "limited_width": 0.474079518886219,
+      "match_left": 9.33202129218978,
+      "match_right": 10.806100811075998,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "peak_x": 13.387838433525568,
+      "peak_height": 64.98069463428374,
+      "threshold": 41.05686082271479,
+      "members_x": [
+        13.387838433525568
+      ],
+      "raw70_left": 13.17202618917716,
+      "raw70_right": 13.604612444926401,
+      "valley_limited_left": 13.17202618917716,
+      "valley_limited_right": 13.604612444926401,
+      "limited_width": 0.43258625574924103,
+      "match_left": 12.67202618917716,
+      "match_right": 14.104612444926401,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "peak_x": 19.104807278112162,
+      "peak_height": 112.84682868092051,
+      "threshold": 41.05686082271479,
+      "members_x": [
+        19.104807278112162
+      ],
+      "raw70_left": 18.811542925131292,
+      "raw70_right": 19.391679911139885,
+      "valley_limited_left": 18.811542925131292,
+      "valley_limited_right": 19.391679911139885,
+      "limited_width": 0.5801369860085934,
+      "match_left": 18.311542925131292,
+      "match_right": 19.891679911139885,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "peak_x": 19.973207608935443,
+      "peak_height": 59.25735049065119,
+      "threshold": 41.05686082271479,
+      "members_x": [
+        19.973207608935443
+      ],
+      "raw70_left": 18.493697154749807,
+      "raw70_right": 20.192633588162536,
+      "valley_limited_left": 19.68374083199435,
+      "valley_limited_right": 20.192633588162536,
+      "limited_width": 0.5088927561681871,
+      "match_left": 19.18374083199435,
+      "match_right": 20.692633588162536,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": true
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "peak_x": 23.881009097640202,
+      "peak_height": 134.84316376214278,
+      "threshold": 41.05686082271479,
+      "members_x": [
+        23.229708849522744,
+        23.881009097640202,
+        24.749409428463483
+      ],
+      "raw70_left": 23.00597384443149,
+      "raw70_right": 24.21457731364505,
+      "valley_limited_left": 23.00597384443149,
+      "valley_limited_right": 24.21457731364505,
+      "limited_width": 1.2086034692135605,
+      "match_left": 22.50597384443149,
+      "match_right": 24.71457731364505,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "peak_x": 28.946677694109336,
+      "peak_height": 73.62777659532372,
+      "threshold": 41.05686082271479,
+      "members_x": [
+        28.946677694109336
+      ],
+      "raw70_left": 28.705004892896063,
+      "raw70_right": 29.349542708920666,
+      "valley_limited_left": 28.705004892896063,
+      "valley_limited_right": 29.349542708920666,
+      "limited_width": 0.6445378160246023,
+      "match_left": 28.205004892896063,
+      "match_right": 29.849542708920666,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "peak_x": 32.05844554622609,
+      "peak_height": 61.1855117769216,
+      "threshold": 41.05686082271479,
+      "members_x": [
+        32.05844554622609
+      ],
+      "raw70_left": 31.878433615476705,
+      "raw70_right": 32.25563210674936,
+      "valley_limited_left": 31.878433615476705,
+      "valley_limited_right": 32.25563210674936,
+      "limited_width": 0.3771984912726545,
+      "match_left": 31.378433615476705,
+      "match_right": 32.75563210674936,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "peak_x": 32.782112488578825,
+      "peak_height": 56.04732844963988,
+      "threshold": 41.05686082271479,
+      "members_x": [
+        32.782112488578825
+      ],
+      "raw70_left": 32.56582306076634,
+      "raw70_right": 32.9279235639658,
+      "valley_limited_left": 32.56582306076634,
+      "valley_limited_right": 32.9279235639658,
+      "limited_width": 0.3621005031994571,
+      "match_left": 32.06582306076634,
+      "match_right": 33.4279235639658,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "peak_x": 35.89388034069558,
+      "peak_height": 56.31058520885293,
+      "threshold": 41.05686082271479,
+      "members_x": [
+        35.89388034069558
+      ],
+      "raw70_left": 35.55842863070652,
+      "raw70_right": 36.14893965750339,
+      "valley_limited_left": 35.55842863070652,
+      "valley_limited_right": 36.14893965750339,
+      "limited_width": 0.5905110267968681,
+      "match_left": 35.05842863070652,
+      "match_right": 36.64893965750339,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "peak_x": 42.40688282187018,
+      "peak_height": 88.85828296651806,
+      "threshold": 41.05686082271479,
+      "members_x": [
+        41.68321587951745,
+        42.40688282187018
+      ],
+      "raw70_left": 42.102266964603054,
+      "raw70_right": 42.658640738239086,
+      "valley_limited_left": 42.102266964603054,
+      "valley_limited_right": 42.658640738239086,
+      "limited_width": 0.5563737736360324,
+      "match_left": 41.602266964603054,
+      "match_right": 43.158640738239086,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "peak_x": 9.190570167879713,
+      "peak_height": 127.27896486225856,
+      "threshold": 44.215080886000536,
+      "members_x": [
+        9.190570167879713
+      ],
+      "raw70_left": 8.9312470381243,
+      "raw70_right": 9.38765497206938,
+      "valley_limited_left": 8.9312470381243,
+      "valley_limited_right": 9.38765497206938,
+      "limited_width": 0.45640793394507995,
+      "match_left": 8.4312470381243,
+      "match_right": 9.88765497206938,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "peak_x": 10.058970498702994,
+      "peak_height": 92.30641509492753,
+      "threshold": 44.215080886000536,
+      "members_x": [
+        10.058970498702994,
+        10.565537358349907
+      ],
+      "raw70_left": 9.83202129218978,
+      "raw70_right": 10.306100811075998,
+      "valley_limited_left": 9.83202129218978,
+      "valley_limited_right": 10.306100811075998,
+      "limited_width": 0.474079518886219,
+      "match_left": 9.33202129218978,
+      "match_right": 10.806100811075998,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "peak_x": 13.387838433525568,
+      "peak_height": 64.98069463428374,
+      "threshold": 44.215080886000536,
+      "members_x": [
+        13.387838433525568
+      ],
+      "raw70_left": 13.17202618917716,
+      "raw70_right": 13.604612444926401,
+      "valley_limited_left": 13.17202618917716,
+      "valley_limited_right": 13.604612444926401,
+      "limited_width": 0.43258625574924103,
+      "match_left": 12.67202618917716,
+      "match_right": 14.104612444926401,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "peak_x": 19.104807278112162,
+      "peak_height": 112.84682868092051,
+      "threshold": 44.215080886000536,
+      "members_x": [
+        19.104807278112162
+      ],
+      "raw70_left": 18.811542925131292,
+      "raw70_right": 19.391679911139885,
+      "valley_limited_left": 18.811542925131292,
+      "valley_limited_right": 19.391679911139885,
+      "limited_width": 0.5801369860085934,
+      "match_left": 18.311542925131292,
+      "match_right": 19.891679911139885,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "peak_x": 19.973207608935443,
+      "peak_height": 59.25735049065119,
+      "threshold": 44.215080886000536,
+      "members_x": [
+        19.973207608935443
+      ],
+      "raw70_left": 18.493697154749807,
+      "raw70_right": 20.192633588162536,
+      "valley_limited_left": 19.68374083199435,
+      "valley_limited_right": 20.192633588162536,
+      "limited_width": 0.5088927561681871,
+      "match_left": 19.18374083199435,
+      "match_right": 20.692633588162536,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": true
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "peak_x": 23.881009097640202,
+      "peak_height": 134.84316376214278,
+      "threshold": 44.215080886000536,
+      "members_x": [
+        23.229708849522744,
+        23.881009097640202,
+        24.749409428463483
+      ],
+      "raw70_left": 23.00597384443149,
+      "raw70_right": 24.21457731364505,
+      "valley_limited_left": 23.00597384443149,
+      "valley_limited_right": 24.21457731364505,
+      "limited_width": 1.2086034692135605,
+      "match_left": 22.50597384443149,
+      "match_right": 24.71457731364505,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "peak_x": 28.946677694109336,
+      "peak_height": 73.62777659532372,
+      "threshold": 44.215080886000536,
+      "members_x": [
+        28.946677694109336
+      ],
+      "raw70_left": 28.705004892896063,
+      "raw70_right": 29.349542708920666,
+      "valley_limited_left": 28.705004892896063,
+      "valley_limited_right": 29.349542708920666,
+      "limited_width": 0.6445378160246023,
+      "match_left": 28.205004892896063,
+      "match_right": 29.849542708920666,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "peak_x": 32.05844554622609,
+      "peak_height": 61.1855117769216,
+      "threshold": 44.215080886000536,
+      "members_x": [
+        32.05844554622609
+      ],
+      "raw70_left": 31.878433615476705,
+      "raw70_right": 32.25563210674936,
+      "valley_limited_left": 31.878433615476705,
+      "valley_limited_right": 32.25563210674936,
+      "limited_width": 0.3771984912726545,
+      "match_left": 31.378433615476705,
+      "match_right": 32.75563210674936,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "peak_x": 32.782112488578825,
+      "peak_height": 56.04732844963988,
+      "threshold": 44.215080886000536,
+      "members_x": [
+        32.782112488578825
+      ],
+      "raw70_left": 32.56582306076634,
+      "raw70_right": 32.9279235639658,
+      "valley_limited_left": 32.56582306076634,
+      "valley_limited_right": 32.9279235639658,
+      "limited_width": 0.3621005031994571,
+      "match_left": 32.06582306076634,
+      "match_right": 33.4279235639658,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "peak_x": 35.89388034069558,
+      "peak_height": 56.31058520885293,
+      "threshold": 44.215080886000536,
+      "members_x": [
+        35.89388034069558
+      ],
+      "raw70_left": 35.55842863070652,
+      "raw70_right": 36.14893965750339,
+      "valley_limited_left": 35.55842863070652,
+      "valley_limited_right": 36.14893965750339,
+      "limited_width": 0.5905110267968681,
+      "match_left": 35.05842863070652,
+      "match_right": 36.64893965750339,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "peak_x": 42.40688282187018,
+      "peak_height": 88.85828296651806,
+      "threshold": 44.215080886000536,
+      "members_x": [
+        41.68321587951745,
+        42.40688282187018
+      ],
+      "raw70_left": 42.102266964603054,
+      "raw70_right": 42.658640738239086,
+      "valley_limited_left": 42.102266964603054,
+      "valley_limited_right": 42.658640738239086,
+      "limited_width": 0.5563737736360324,
+      "match_left": 41.602266964603054,
+      "match_right": 43.158640738239086,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "peak_x": 6.945017466567711,
+      "peak_height": 52.518733000861005,
+      "threshold": 49.381791464023784,
+      "members_x": [
+        6.945017466567711
+      ],
+      "raw70_left": 6.813729741314492,
+      "raw70_right": 7.049905893029124,
+      "valley_limited_left": 6.813729741314492,
+      "valley_limited_right": 7.049905893029124,
+      "limited_width": 0.23617615171463235,
+      "match_left": 6.313729741314492,
+      "match_right": 7.549905893029124,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "peak_x": 9.115335424870121,
+      "peak_height": 74.6443538701285,
+      "threshold": 49.381791464023784,
+      "members_x": [
+        9.115335424870121
+      ],
+      "raw70_left": 8.894499407472942,
+      "raw70_right": 9.328325270519445,
+      "valley_limited_left": 8.894499407472942,
+      "valley_limited_right": 9.328325270519445,
+      "limited_width": 0.4338258630465024,
+      "match_left": 8.394499407472942,
+      "match_right": 9.828325270519445,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "peak_x": 10.200494404021326,
+      "peak_height": 108.79759100486248,
+      "threshold": 49.381791464023784,
+      "members_x": [
+        10.200494404021326
+      ],
+      "raw70_left": 9.722373309228711,
+      "raw70_right": 10.430533023403893,
+      "valley_limited_left": 9.722373309228711,
+      "valley_limited_right": 10.430533023403893,
+      "limited_width": 0.7081597141751814,
+      "match_left": 9.222373309228711,
+      "match_right": 10.930533023403893,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "peak_x": 11.213309451229117,
+      "peak_height": 54.771743731499726,
+      "threshold": 49.381791464023784,
+      "members_x": [
+        11.213309451229117
+      ],
+      "raw70_left": 10.87211738314412,
+      "raw70_right": 13.046873904623949,
+      "valley_limited_left": 10.87211738314412,
+      "valley_limited_right": 11.502685179002771,
+      "limited_width": 0.6305677958586511,
+      "match_left": 10.37211738314412,
+      "match_right": 12.002685179002771,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": true
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "peak_x": 12.660188090097389,
+      "peak_height": 130.69883608505626,
+      "threshold": 49.381791464023784,
+      "members_x": [
+        12.009092702606667,
+        12.660188090097389
+      ],
+      "raw70_left": 12.481287372080173,
+      "raw70_right": 12.870840241547942,
+      "valley_limited_left": 12.481287372080173,
+      "valley_limited_right": 12.870840241547942,
+      "limited_width": 0.389552869467769,
+      "match_left": 11.981287372080173,
+      "match_right": 13.370840241547942,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "peak_x": 15.336913572003697,
+      "peak_height": 64.14268449702547,
+      "threshold": 49.381791464023784,
+      "members_x": [
+        15.336913572003697
+      ],
+      "raw70_left": 15.07834626500725,
+      "raw70_right": 15.591084104922432,
+      "valley_limited_left": 15.07834626500725,
+      "valley_limited_right": 15.591084104922432,
+      "limited_width": 0.5127378399151823,
+      "match_left": 14.57834626500725,
+      "match_right": 16.09108410492243,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "peak_x": 17.79660725807976,
+      "peak_height": 136.79554143624523,
+      "threshold": 49.381791464023784,
+      "members_x": [
+        17.79660725807976
+      ],
+      "raw70_left": 17.50845516502202,
+      "raw70_right": 18.390746023380263,
+      "valley_limited_left": 17.50845516502202,
+      "valley_limited_right": 18.390746023380263,
+      "limited_width": 0.8822908583582425,
+      "match_left": 17.00845516502202,
+      "match_right": 18.890746023380263,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "peak_x": 19.315829828891445,
+      "peak_height": 68.79238474267697,
+      "threshold": 49.381791464023784,
+      "members_x": [
+        19.315829828891445
+      ],
+      "raw70_left": 19.16520595789341,
+      "raw70_right": 19.444267987131987,
+      "valley_limited_left": 19.16520595789341,
+      "valley_limited_right": 19.444267987131987,
+      "limited_width": 0.2790620292385775,
+      "match_left": 18.66520595789341,
+      "match_right": 19.944267987131987,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "peak_x": 23.294746085779195,
+      "peak_height": 115.69100749076233,
+      "threshold": 49.381791464023784,
+      "members_x": [
+        23.294746085779195
+      ],
+      "raw70_left": 23.025649822890763,
+      "raw70_right": 23.654395272723626,
+      "valley_limited_left": 23.025649822890763,
+      "valley_limited_right": 23.654395272723626,
+      "limited_width": 0.6287454498328628,
+      "match_left": 22.525649822890763,
+      "match_right": 24.154395272723626,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "peak_x": 24.09052933715675,
+      "peak_height": 76.47197902931651,
+      "threshold": 49.381791464023784,
+      "members_x": [
+        24.09052933715675
+      ],
+      "raw70_left": 22.878218154539,
+      "raw70_right": 24.322558527516374,
+      "valley_limited_left": 23.873497541326508,
+      "valley_limited_right": 24.322558527516374,
+      "limited_width": 0.4490609861898669,
+      "match_left": 23.373497541326508,
+      "match_right": 24.822558527516374,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": true
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "peak_x": 24.813968656590884,
+      "peak_height": 80.79059023528379,
+      "threshold": 49.381791464023784,
+      "members_x": [
+        24.813968656590884,
+        25.17568831630795
+      ],
+      "raw70_left": 24.593038228823538,
+      "raw70_right": 25.456328519554628,
+      "valley_limited_left": 24.593038228823538,
+      "valley_limited_right": 25.456328519554628,
+      "limited_width": 0.86329029073109,
+      "match_left": 24.093038228823538,
+      "match_right": 25.956328519554628,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "peak_x": 25.89912763574209,
+      "peak_height": 74.066155773096,
+      "threshold": 49.381791464023784,
+      "members_x": [
+        25.89912763574209
+      ],
+      "raw70_left": 24.563710822112526,
+      "raw70_right": 26.238624051657975,
+      "valley_limited_left": 25.537407976025023,
+      "valley_limited_right": 26.238624051657975,
+      "limited_width": 0.7012160756329529,
+      "match_left": 25.037407976025023,
+      "match_right": 26.738624051657975,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": true
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "peak_x": 28.35882132181815,
+      "peak_height": 52.09903330897748,
+      "threshold": 49.381791464023784,
+      "members_x": [
+        28.35882132181815
+      ],
+      "raw70_left": 28.071740579778364,
+      "raw70_right": 28.826161241042794,
+      "valley_limited_left": 28.071740579778364,
+      "valley_limited_right": 28.826161241042794,
+      "limited_width": 0.7544206612644295,
+      "match_left": 27.571740579778364,
+      "match_right": 29.326161241042794,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "peak_x": 30.312107484290323,
+      "peak_height": 50.3019712735578,
+      "threshold": 49.381791464023784,
+      "members_x": [
+        30.312107484290323
+      ],
+      "raw70_left": 30.067310685672194,
+      "raw70_right": 30.68641129556221,
+      "valley_limited_left": 30.067310685672194,
+      "valley_limited_right": 30.68641129556221,
+      "limited_width": 0.6191006098900154,
+      "match_left": 29.567310685672194,
+      "match_right": 31.18641129556221,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "peak_x": 31.46961039538494,
+      "peak_height": 68.97047536931782,
+      "threshold": 49.381791464023784,
+      "members_x": [
+        31.46961039538494
+      ],
+      "raw70_left": 31.311958964205232,
+      "raw70_right": 31.68744420403715,
+      "valley_limited_left": 31.311958964205232,
+      "valley_limited_right": 31.68744420403715,
+      "limited_width": 0.3754852398319173,
+      "match_left": 30.811958964205232,
+      "match_right": 32.18744420403715,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "peak_x": 34.580399468951725,
+      "peak_height": 87.62617079167498,
+      "threshold": 49.381791464023784,
+      "members_x": [
+        34.580399468951725
+      ],
+      "raw70_left": 34.34128597323791,
+      "raw70_right": 35.26256782356558,
+      "valley_limited_left": 34.34128597323791,
+      "valley_limited_right": 35.26256782356558,
+      "limited_width": 0.9212818503276736,
+      "match_left": 33.84128597323791,
+      "match_right": 35.76256782356558,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "peak_x": 9.115335424870121,
+      "peak_height": 74.6443538701285,
+      "threshold": 53.18039080741023,
+      "members_x": [
+        9.115335424870121
+      ],
+      "raw70_left": 8.894499407472942,
+      "raw70_right": 9.328325270519445,
+      "valley_limited_left": 8.894499407472942,
+      "valley_limited_right": 9.328325270519445,
+      "limited_width": 0.4338258630465024,
+      "match_left": 8.394499407472942,
+      "match_right": 9.828325270519445,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "peak_x": 10.200494404021326,
+      "peak_height": 108.79759100486248,
+      "threshold": 53.18039080741023,
+      "members_x": [
+        10.200494404021326
+      ],
+      "raw70_left": 9.722373309228711,
+      "raw70_right": 10.430533023403893,
+      "valley_limited_left": 9.722373309228711,
+      "valley_limited_right": 10.430533023403893,
+      "limited_width": 0.7081597141751814,
+      "match_left": 9.222373309228711,
+      "match_right": 10.930533023403893,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "peak_x": 11.213309451229117,
+      "peak_height": 54.771743731499726,
+      "threshold": 53.18039080741023,
+      "members_x": [
+        11.213309451229117
+      ],
+      "raw70_left": 10.87211738314412,
+      "raw70_right": 13.046873904623949,
+      "valley_limited_left": 10.87211738314412,
+      "valley_limited_right": 11.502685179002771,
+      "limited_width": 0.6305677958586511,
+      "match_left": 10.37211738314412,
+      "match_right": 12.002685179002771,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": true
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "peak_x": 12.660188090097389,
+      "peak_height": 130.69883608505626,
+      "threshold": 53.18039080741023,
+      "members_x": [
+        12.009092702606667,
+        12.660188090097389
+      ],
+      "raw70_left": 12.481287372080173,
+      "raw70_right": 12.870840241547942,
+      "valley_limited_left": 12.481287372080173,
+      "valley_limited_right": 12.870840241547942,
+      "limited_width": 0.389552869467769,
+      "match_left": 11.981287372080173,
+      "match_right": 13.370840241547942,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "peak_x": 15.336913572003697,
+      "peak_height": 64.14268449702547,
+      "threshold": 53.18039080741023,
+      "members_x": [
+        15.336913572003697
+      ],
+      "raw70_left": 15.07834626500725,
+      "raw70_right": 15.591084104922432,
+      "valley_limited_left": 15.07834626500725,
+      "valley_limited_right": 15.591084104922432,
+      "limited_width": 0.5127378399151823,
+      "match_left": 14.57834626500725,
+      "match_right": 16.09108410492243,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "peak_x": 17.79660725807976,
+      "peak_height": 136.79554143624523,
+      "threshold": 53.18039080741023,
+      "members_x": [
+        17.79660725807976
+      ],
+      "raw70_left": 17.50845516502202,
+      "raw70_right": 18.390746023380263,
+      "valley_limited_left": 17.50845516502202,
+      "valley_limited_right": 18.390746023380263,
+      "limited_width": 0.8822908583582425,
+      "match_left": 17.00845516502202,
+      "match_right": 18.890746023380263,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "peak_x": 19.315829828891445,
+      "peak_height": 68.79238474267697,
+      "threshold": 53.18039080741023,
+      "members_x": [
+        19.315829828891445
+      ],
+      "raw70_left": 19.16520595789341,
+      "raw70_right": 19.444267987131987,
+      "valley_limited_left": 19.16520595789341,
+      "valley_limited_right": 19.444267987131987,
+      "limited_width": 0.2790620292385775,
+      "match_left": 18.66520595789341,
+      "match_right": 19.944267987131987,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "peak_x": 23.294746085779195,
+      "peak_height": 115.69100749076233,
+      "threshold": 53.18039080741023,
+      "members_x": [
+        23.294746085779195
+      ],
+      "raw70_left": 23.025649822890763,
+      "raw70_right": 23.654395272723626,
+      "valley_limited_left": 23.025649822890763,
+      "valley_limited_right": 23.654395272723626,
+      "limited_width": 0.6287454498328628,
+      "match_left": 22.525649822890763,
+      "match_right": 24.154395272723626,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "peak_x": 24.09052933715675,
+      "peak_height": 76.47197902931651,
+      "threshold": 53.18039080741023,
+      "members_x": [
+        24.09052933715675
+      ],
+      "raw70_left": 22.878218154539,
+      "raw70_right": 24.322558527516374,
+      "valley_limited_left": 23.873497541326508,
+      "valley_limited_right": 24.322558527516374,
+      "limited_width": 0.4490609861898669,
+      "match_left": 23.373497541326508,
+      "match_right": 24.822558527516374,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": true
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "peak_x": 24.813968656590884,
+      "peak_height": 80.79059023528379,
+      "threshold": 53.18039080741023,
+      "members_x": [
+        24.813968656590884,
+        25.17568831630795
+      ],
+      "raw70_left": 24.593038228823538,
+      "raw70_right": 25.456328519554628,
+      "valley_limited_left": 24.593038228823538,
+      "valley_limited_right": 25.456328519554628,
+      "limited_width": 0.86329029073109,
+      "match_left": 24.093038228823538,
+      "match_right": 25.956328519554628,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "peak_x": 25.89912763574209,
+      "peak_height": 74.066155773096,
+      "threshold": 53.18039080741023,
+      "members_x": [
+        25.89912763574209
+      ],
+      "raw70_left": 24.563710822112526,
+      "raw70_right": 26.238624051657975,
+      "valley_limited_left": 25.537407976025023,
+      "valley_limited_right": 26.238624051657975,
+      "limited_width": 0.7012160756329529,
+      "match_left": 25.037407976025023,
+      "match_right": 26.738624051657975,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": true
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "peak_x": 31.46961039538494,
+      "peak_height": 68.97047536931782,
+      "threshold": 53.18039080741023,
+      "members_x": [
+        31.46961039538494
+      ],
+      "raw70_left": 31.311958964205232,
+      "raw70_right": 31.68744420403715,
+      "valley_limited_left": 31.311958964205232,
+      "valley_limited_right": 31.68744420403715,
+      "limited_width": 0.3754852398319173,
+      "match_left": 30.811958964205232,
+      "match_right": 32.18744420403715,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "peak_x": 34.580399468951725,
+      "peak_height": 87.62617079167498,
+      "threshold": 53.18039080741023,
+      "members_x": [
+        34.580399468951725
+      ],
+      "raw70_left": 34.34128597323791,
+      "raw70_right": 35.26256782356558,
+      "valley_limited_left": 34.34128597323791,
+      "valley_limited_right": 35.26256782356558,
+      "limited_width": 0.9212818503276736,
+      "match_left": 33.84128597323791,
+      "match_right": 35.76256782356558,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "peak_x": 8.393895385753057,
+      "peak_height": 49.07868406539586,
+      "threshold": 36.79243463047488,
+      "members_x": [
+        8.393895385753057
+      ],
+      "raw70_left": 8.149363384450805,
+      "raw70_right": 8.611959871656246,
+      "valley_limited_left": 8.149363384450805,
+      "valley_limited_right": 8.611959871656246,
+      "limited_width": 0.4625964872054418,
+      "match_left": 7.649363384450805,
+      "match_right": 9.111959871656246,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "peak_x": 9.334590558294348,
+      "peak_height": 46.156345008417475,
+      "threshold": 36.79243463047488,
+      "members_x": [
+        9.334590558294348
+      ],
+      "raw70_left": 9.037509034584483,
+      "raw70_right": 9.67721130203627,
+      "valley_limited_left": 9.037509034584483,
+      "valley_limited_right": 9.67721130203627,
+      "limited_width": 0.6397022674517867,
+      "match_left": 8.537509034584483,
+      "match_right": 10.17721130203627,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "peak_x": 11.86723140744398,
+      "peak_height": 63.98658508056312,
+      "threshold": 36.79243463047488,
+      "members_x": [
+        11.86723140744398
+      ],
+      "raw70_left": 11.668190827292493,
+      "raw70_right": 12.094285664345414,
+      "valley_limited_left": 11.668190827292493,
+      "valley_limited_right": 12.094285664345414,
+      "limited_width": 0.4260948370529203,
+      "match_left": 11.168190827292493,
+      "match_right": 12.594285664345414,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "peak_x": 14.834039259304971,
+      "peak_height": 44.54402469207861,
+      "threshold": 36.79243463047488,
+      "members_x": [
+        14.834039259304971
+      ],
+      "raw70_left": 14.494096303002852,
+      "raw70_right": 15.118171679247768,
+      "valley_limited_left": 14.494096303002852,
+      "valley_limited_right": 15.118171679247768,
+      "limited_width": 0.6240753762449156,
+      "match_left": 13.994096303002852,
+      "match_right": 15.618171679247768,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "peak_x": 16.715429604387555,
+      "peak_height": 38.93263112899933,
+      "threshold": 36.79243463047488,
+      "members_x": [
+        16.715429604387555
+      ],
+      "raw70_left": 16.51685190951593,
+      "raw70_right": 18.712988926328713,
+      "valley_limited_left": 16.51685190951593,
+      "valley_limited_right": 16.932513105743237,
+      "limited_width": 0.41566119622730824,
+      "match_left": 16.01685190951593,
+      "match_right": 17.432513105743237,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": true
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "peak_x": 17.728485944047407,
+      "peak_height": 76.84444036298126,
+      "threshold": 36.79243463047488,
+      "members_x": [
+        17.728485944047407
+      ],
+      "raw70_left": 17.430620597897995,
+      "raw70_right": 18.362320273589656,
+      "valley_limited_left": 17.430620597897995,
+      "valley_limited_right": 18.362320273589656,
+      "limited_width": 0.9316996756916609,
+      "match_left": 16.930620597897995,
+      "match_right": 18.862320273589656,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "peak_x": 20.40584912743416,
+      "peak_height": 87.85427481800798,
+      "threshold": 36.79243463047488,
+      "members_x": [
+        20.40584912743416
+      ],
+      "raw70_left": 20.1545778981248,
+      "raw70_right": 21.33670043370874,
+      "valley_limited_left": 20.1545778981248,
+      "valley_limited_right": 20.767654963026963,
+      "limited_width": 0.6130770649021642,
+      "match_left": 19.6545778981248,
+      "match_right": 21.267654963026963,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": true
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "peak_x": 21.129460798619764,
+      "peak_height": 106.84204171894254,
+      "threshold": 36.79243463047488,
+      "members_x": [
+        21.129460798619764
+      ],
+      "raw70_left": 20.84537982953328,
+      "raw70_right": 21.295600346140628,
+      "valley_limited_left": 20.84537982953328,
+      "valley_limited_right": 21.295600346140628,
+      "limited_width": 0.45022051660734874,
+      "match_left": 20.34537982953328,
+      "match_right": 21.795600346140628,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "peak_x": 22.431961806753858,
+      "peak_height": 72.62317197965882,
+      "threshold": 36.79243463047488,
+      "members_x": [
+        22.431961806753858
+      ],
+      "raw70_left": 22.20737509841917,
+      "raw70_right": 22.767502258242644,
+      "valley_limited_left": 22.20737509841917,
+      "valley_limited_right": 22.767502258242644,
+      "limited_width": 0.5601271598234732,
+      "match_left": 21.70737509841917,
+      "match_right": 23.267502258242644,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "peak_x": 23.300295812176593,
+      "peak_height": 62.84402437323473,
+      "threshold": 36.79243463047488,
+      "members_x": [
+        23.300295812176593
+      ],
+      "raw70_left": 23.097752217599716,
+      "raw70_right": 24.573139107962408,
+      "valley_limited_left": 23.097752217599716,
+      "valley_limited_right": 23.589740480650836,
+      "limited_width": 0.49198826305111965,
+      "match_left": 22.597752217599716,
+      "match_right": 24.089740480650836,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": true
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "peak_x": 23.951546316243636,
+      "peak_height": 92.49591936479425,
+      "threshold": 36.79243463047488,
+      "members_x": [
+        23.951546316243636
+      ],
+      "raw70_left": 23.742793585744085,
+      "raw70_right": 24.2629798847594,
+      "valley_limited_left": 23.742793585744085,
+      "valley_limited_right": 24.2629798847594,
+      "limited_width": 0.5201862990153145,
+      "match_left": 23.242793585744085,
+      "match_right": 24.7629798847594,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "peak_x": 27.641965839290243,
+      "peak_height": 44.489725818992326,
+      "threshold": 36.79243463047488,
+      "members_x": [
+        27.641965839290243
+      ],
+      "raw70_left": 27.353314790471586,
+      "raw70_right": 27.985923170465377,
+      "valley_limited_left": 27.353314790471586,
+      "valley_limited_right": 27.985923170465377,
+      "limited_width": 0.6326083799937905,
+      "match_left": 26.853314790471586,
+      "match_right": 28.485923170465377,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "peak_x": 29.668078518609942,
+      "peak_height": 54.023601286082055,
+      "threshold": 36.79243463047488,
+      "members_x": [
+        29.668078518609942
+      ],
+      "raw70_left": 29.379800992874586,
+      "raw70_right": 30.030718947463438,
+      "valley_limited_left": 29.379800992874586,
+      "valley_limited_right": 30.030718947463438,
+      "limited_width": 0.6509179545888522,
+      "match_left": 28.879800992874586,
+      "match_right": 30.530718947463438,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "peak_x": 30.75349602538836,
+      "peak_height": 50.90792486082637,
+      "threshold": 36.79243463047488,
+      "members_x": [
+        30.75349602538836
+      ],
+      "raw70_left": 30.555665313849886,
+      "raw70_right": 30.939305853127227,
+      "valley_limited_left": 30.555665313849886,
+      "valley_limited_right": 30.939305853127227,
+      "limited_width": 0.38364053927734076,
+      "match_left": 30.055665313849886,
+      "match_right": 31.439305853127227,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "peak_x": 34.3715543813164,
+      "peak_height": 60.926430055819594,
+      "threshold": 36.79243463047488,
+      "members_x": [
+        34.3715543813164
+      ],
+      "raw70_left": 33.775812959784176,
+      "raw70_right": 34.66302610882926,
+      "valley_limited_left": 33.775812959784176,
+      "valley_limited_right": 34.66302610882926,
+      "limited_width": 0.8872131490450812,
+      "match_left": 33.275812959784176,
+      "match_right": 35.16302610882926,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "peak_x": 36.3976670606361,
+      "peak_height": 75.48135604131141,
+      "threshold": 36.79243463047488,
+      "members_x": [
+        36.3976670606361,
+        36.75947289622891
+      ],
+      "raw70_left": 35.88909160078084,
+      "raw70_right": 37.07954167798795,
+      "valley_limited_left": 35.88909160078084,
+      "valley_limited_right": 37.07954167798795,
+      "limited_width": 1.1904500772071103,
+      "match_left": 35.38909160078084,
+      "match_right": 37.57954167798795,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "peak_x": 8.393895385753057,
+      "peak_height": 49.07868406539586,
+      "threshold": 39.62262190974217,
+      "members_x": [
+        8.393895385753057
+      ],
+      "raw70_left": 8.149363384450805,
+      "raw70_right": 8.611959871656246,
+      "valley_limited_left": 8.149363384450805,
+      "valley_limited_right": 8.611959871656246,
+      "limited_width": 0.4625964872054418,
+      "match_left": 7.649363384450805,
+      "match_right": 9.111959871656246,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "peak_x": 9.334590558294348,
+      "peak_height": 46.156345008417475,
+      "threshold": 39.62262190974217,
+      "members_x": [
+        9.334590558294348
+      ],
+      "raw70_left": 9.037509034584483,
+      "raw70_right": 9.67721130203627,
+      "valley_limited_left": 9.037509034584483,
+      "valley_limited_right": 9.67721130203627,
+      "limited_width": 0.6397022674517867,
+      "match_left": 8.537509034584483,
+      "match_right": 10.17721130203627,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "peak_x": 11.86723140744398,
+      "peak_height": 63.98658508056312,
+      "threshold": 39.62262190974217,
+      "members_x": [
+        11.86723140744398
+      ],
+      "raw70_left": 11.668190827292493,
+      "raw70_right": 12.094285664345414,
+      "valley_limited_left": 11.668190827292493,
+      "valley_limited_right": 12.094285664345414,
+      "limited_width": 0.4260948370529203,
+      "match_left": 11.168190827292493,
+      "match_right": 12.594285664345414,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "peak_x": 14.834039259304971,
+      "peak_height": 44.54402469207861,
+      "threshold": 39.62262190974217,
+      "members_x": [
+        14.834039259304971
+      ],
+      "raw70_left": 14.494096303002852,
+      "raw70_right": 15.118171679247768,
+      "valley_limited_left": 14.494096303002852,
+      "valley_limited_right": 15.118171679247768,
+      "limited_width": 0.6240753762449156,
+      "match_left": 13.994096303002852,
+      "match_right": 15.618171679247768,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "peak_x": 17.728485944047407,
+      "peak_height": 76.84444036298126,
+      "threshold": 39.62262190974217,
+      "members_x": [
+        17.728485944047407
+      ],
+      "raw70_left": 17.430620597897995,
+      "raw70_right": 18.362320273589656,
+      "valley_limited_left": 17.430620597897995,
+      "valley_limited_right": 18.362320273589656,
+      "limited_width": 0.9316996756916609,
+      "match_left": 16.930620597897995,
+      "match_right": 18.862320273589656,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "peak_x": 20.40584912743416,
+      "peak_height": 87.85427481800798,
+      "threshold": 39.62262190974217,
+      "members_x": [
+        20.40584912743416
+      ],
+      "raw70_left": 20.1545778981248,
+      "raw70_right": 21.33670043370874,
+      "valley_limited_left": 20.1545778981248,
+      "valley_limited_right": 20.767654963026963,
+      "limited_width": 0.6130770649021642,
+      "match_left": 19.6545778981248,
+      "match_right": 21.267654963026963,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": true
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "peak_x": 21.129460798619764,
+      "peak_height": 106.84204171894254,
+      "threshold": 39.62262190974217,
+      "members_x": [
+        21.129460798619764
+      ],
+      "raw70_left": 20.84537982953328,
+      "raw70_right": 21.295600346140628,
+      "valley_limited_left": 20.84537982953328,
+      "valley_limited_right": 21.295600346140628,
+      "limited_width": 0.45022051660734874,
+      "match_left": 20.34537982953328,
+      "match_right": 21.795600346140628,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "peak_x": 22.431961806753858,
+      "peak_height": 72.62317197965882,
+      "threshold": 39.62262190974217,
+      "members_x": [
+        22.431961806753858
+      ],
+      "raw70_left": 22.20737509841917,
+      "raw70_right": 22.767502258242644,
+      "valley_limited_left": 22.20737509841917,
+      "valley_limited_right": 22.767502258242644,
+      "limited_width": 0.5601271598234732,
+      "match_left": 21.70737509841917,
+      "match_right": 23.267502258242644,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "peak_x": 23.300295812176593,
+      "peak_height": 62.84402437323473,
+      "threshold": 39.62262190974217,
+      "members_x": [
+        23.300295812176593
+      ],
+      "raw70_left": 23.097752217599716,
+      "raw70_right": 24.573139107962408,
+      "valley_limited_left": 23.097752217599716,
+      "valley_limited_right": 23.589740480650836,
+      "limited_width": 0.49198826305111965,
+      "match_left": 22.597752217599716,
+      "match_right": 24.089740480650836,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": true
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "peak_x": 23.951546316243636,
+      "peak_height": 92.49591936479425,
+      "threshold": 39.62262190974217,
+      "members_x": [
+        23.951546316243636
+      ],
+      "raw70_left": 23.742793585744085,
+      "raw70_right": 24.2629798847594,
+      "valley_limited_left": 23.742793585744085,
+      "valley_limited_right": 24.2629798847594,
+      "limited_width": 0.5201862990153145,
+      "match_left": 23.242793585744085,
+      "match_right": 24.7629798847594,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "peak_x": 27.641965839290243,
+      "peak_height": 44.489725818992326,
+      "threshold": 39.62262190974217,
+      "members_x": [
+        27.641965839290243
+      ],
+      "raw70_left": 27.353314790471586,
+      "raw70_right": 27.985923170465377,
+      "valley_limited_left": 27.353314790471586,
+      "valley_limited_right": 27.985923170465377,
+      "limited_width": 0.6326083799937905,
+      "match_left": 26.853314790471586,
+      "match_right": 28.485923170465377,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "peak_x": 29.668078518609942,
+      "peak_height": 54.023601286082055,
+      "threshold": 39.62262190974217,
+      "members_x": [
+        29.668078518609942
+      ],
+      "raw70_left": 29.379800992874586,
+      "raw70_right": 30.030718947463438,
+      "valley_limited_left": 29.379800992874586,
+      "valley_limited_right": 30.030718947463438,
+      "limited_width": 0.6509179545888522,
+      "match_left": 28.879800992874586,
+      "match_right": 30.530718947463438,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "peak_x": 30.75349602538836,
+      "peak_height": 50.90792486082637,
+      "threshold": 39.62262190974217,
+      "members_x": [
+        30.75349602538836
+      ],
+      "raw70_left": 30.555665313849886,
+      "raw70_right": 30.939305853127227,
+      "valley_limited_left": 30.555665313849886,
+      "valley_limited_right": 30.939305853127227,
+      "limited_width": 0.38364053927734076,
+      "match_left": 30.055665313849886,
+      "match_right": 31.439305853127227,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "peak_x": 34.3715543813164,
+      "peak_height": 60.926430055819594,
+      "threshold": 39.62262190974217,
+      "members_x": [
+        34.3715543813164
+      ],
+      "raw70_left": 33.775812959784176,
+      "raw70_right": 34.66302610882926,
+      "valley_limited_left": 33.775812959784176,
+      "valley_limited_right": 34.66302610882926,
+      "limited_width": 0.8872131490450812,
+      "match_left": 33.275812959784176,
+      "match_right": 35.16302610882926,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "peak_x": 36.3976670606361,
+      "peak_height": 75.48135604131141,
+      "threshold": 39.62262190974217,
+      "members_x": [
+        36.3976670606361,
+        36.75947289622891
+      ],
+      "raw70_left": 35.88909160078084,
+      "raw70_right": 37.07954167798795,
+      "valley_limited_left": 35.88909160078084,
+      "valley_limited_right": 37.07954167798795,
+      "limited_width": 1.1904500772071103,
+      "match_left": 35.38909160078084,
+      "match_right": 37.57954167798795,
+      "boundary_left_unobserved": false,
+      "boundary_right_unobserved": false,
+      "valley_clipped": false
+    }
+  ],
+  "matches": [
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 1,
+      "start": 7,
+      "end": 7,
+      "matched": true,
+      "matching_peaks": [
+        6.586527855162415,
+        7.672219259859516
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 2,
+      "start": 9,
+      "end": 10,
+      "matched": true,
+      "matching_peaks": [
+        10.495016912071979
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 3,
+      "start": 10.7,
+      "end": 10.7,
+      "matched": true,
+      "matching_peaks": [
+        10.495016912071979
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 4,
+      "start": 11.6,
+      "end": 12,
+      "matched": true,
+      "matching_peaks": [
+        11.653087743748888
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 5,
+      "start": 13,
+      "end": 13,
+      "matched": true,
+      "matching_peaks": [
+        13.245435137304636
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 6,
+      "start": 16,
+      "end": 16,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 7,
+      "start": 17.5,
+      "end": 17.5,
+      "matched": true,
+      "matching_peaks": [
+        17.443441902133426
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 8,
+      "start": 22,
+      "end": 22,
+      "matched": true,
+      "matching_peaks": [
+        21.930966374881447
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 9,
+      "start": 25,
+      "end": 25,
+      "matched": true,
+      "matching_peaks": [
+        25.694696577831397
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 10,
+      "start": 26,
+      "end": 26,
+      "matched": true,
+      "matching_peaks": [
+        25.694696577831397,
+        26.273731993669852
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 11,
+      "start": 28,
+      "end": 30,
+      "matched": true,
+      "matching_peaks": [
+        28.372735376084247,
+        29.168909072862125,
+        30.254600477559222
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 12,
+      "start": 32,
+      "end": 32,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 13,
+      "start": 37,
+      "end": 37,
+      "matched": true,
+      "matching_peaks": [
+        37.20302546762068
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "category": "tactile",
+      "index": 1,
+      "start": 7,
+      "end": 7,
+      "matched": true,
+      "matching_peaks": [
+        6.586527855162415,
+        7.672219259859516
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "category": "tactile",
+      "index": 2,
+      "start": 10,
+      "end": 10,
+      "matched": true,
+      "matching_peaks": [
+        10.495016912071979
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "category": "tactile",
+      "index": 3,
+      "start": 11,
+      "end": 11,
+      "matched": true,
+      "matching_peaks": [
+        10.495016912071979
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "category": "tactile",
+      "index": 4,
+      "start": 17.5,
+      "end": 17.5,
+      "matched": true,
+      "matching_peaks": [
+        17.443441902133426
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "category": "tactile",
+      "index": 5,
+      "start": 25,
+      "end": 25,
+      "matched": true,
+      "matching_peaks": [
+        25.694696577831397
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "category": "tactile",
+      "index": 6,
+      "start": 26,
+      "end": 26,
+      "matched": true,
+      "matching_peaks": [
+        25.694696577831397,
+        26.273731993669852
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 1,
+      "start": 7,
+      "end": 7,
+      "matched": true,
+      "matching_peaks": [
+        6.586527855162415
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 2,
+      "start": 9,
+      "end": 10,
+      "matched": true,
+      "matching_peaks": [
+        10.495016912071979
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 3,
+      "start": 10.7,
+      "end": 10.7,
+      "matched": true,
+      "matching_peaks": [
+        10.495016912071979
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 4,
+      "start": 11.6,
+      "end": 12,
+      "matched": true,
+      "matching_peaks": [
+        11.653087743748888
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 5,
+      "start": 13,
+      "end": 13,
+      "matched": true,
+      "matching_peaks": [
+        13.245435137304636
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 6,
+      "start": 16,
+      "end": 16,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 7,
+      "start": 17.5,
+      "end": 17.5,
+      "matched": true,
+      "matching_peaks": [
+        17.443441902133426
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 8,
+      "start": 22,
+      "end": 22,
+      "matched": true,
+      "matching_peaks": [
+        21.930966374881447
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 9,
+      "start": 25,
+      "end": 25,
+      "matched": true,
+      "matching_peaks": [
+        25.694696577831397
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 10,
+      "start": 26,
+      "end": 26,
+      "matched": true,
+      "matching_peaks": [
+        25.694696577831397,
+        26.273731993669852
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 11,
+      "start": 28,
+      "end": 30,
+      "matched": true,
+      "matching_peaks": [
+        28.372735376084247,
+        29.168909072862125
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 12,
+      "start": 32,
+      "end": 32,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 13,
+      "start": 37,
+      "end": 37,
+      "matched": true,
+      "matching_peaks": [
+        37.20302546762068
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "category": "tactile",
+      "index": 1,
+      "start": 7,
+      "end": 7,
+      "matched": true,
+      "matching_peaks": [
+        6.586527855162415
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "category": "tactile",
+      "index": 2,
+      "start": 10,
+      "end": 10,
+      "matched": true,
+      "matching_peaks": [
+        10.495016912071979
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "category": "tactile",
+      "index": 3,
+      "start": 11,
+      "end": 11,
+      "matched": true,
+      "matching_peaks": [
+        10.495016912071979
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "category": "tactile",
+      "index": 4,
+      "start": 17.5,
+      "end": 17.5,
+      "matched": true,
+      "matching_peaks": [
+        17.443441902133426
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "category": "tactile",
+      "index": 5,
+      "start": 25,
+      "end": 25,
+      "matched": true,
+      "matching_peaks": [
+        25.694696577831397
+      ]
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "category": "tactile",
+      "index": 6,
+      "start": 26,
+      "end": 26,
+      "matched": true,
+      "matching_peaks": [
+        25.694696577831397,
+        26.273731993669852
+      ]
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 1,
+      "start": 9.6,
+      "end": 9.6,
+      "matched": true,
+      "matching_peaks": [
+        9.190570167879713,
+        10.058970498702994
+      ]
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 2,
+      "start": 18.4,
+      "end": 18.4,
+      "matched": true,
+      "matching_peaks": [
+        19.104807278112162
+      ]
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 3,
+      "start": 23,
+      "end": 23,
+      "matched": true,
+      "matching_peaks": [
+        23.881009097640202
+      ]
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 4,
+      "start": 28.9,
+      "end": 28.9,
+      "matched": true,
+      "matching_peaks": [
+        28.946677694109336
+      ]
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 5,
+      "start": 29.4,
+      "end": 29.4,
+      "matched": true,
+      "matching_peaks": [
+        28.946677694109336
+      ]
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 6,
+      "start": 33,
+      "end": 33,
+      "matched": true,
+      "matching_peaks": [
+        32.782112488578825
+      ]
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 7,
+      "start": 36,
+      "end": 36,
+      "matched": true,
+      "matching_peaks": [
+        35.89388034069558
+      ]
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 8,
+      "start": 38.7,
+      "end": 38.7,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 9,
+      "start": 39.2,
+      "end": 39.2,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 10,
+      "start": 43,
+      "end": 43,
+      "matched": true,
+      "matching_peaks": [
+        42.40688282187018
+      ]
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "category": "tactile",
+      "index": 1,
+      "start": 9.5,
+      "end": 9.5,
+      "matched": true,
+      "matching_peaks": [
+        9.190570167879713,
+        10.058970498702994
+      ]
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "category": "tactile",
+      "index": 2,
+      "start": 18.5,
+      "end": 18.5,
+      "matched": true,
+      "matching_peaks": [
+        19.104807278112162
+      ]
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "category": "tactile",
+      "index": 3,
+      "start": 36.5,
+      "end": 36.5,
+      "matched": true,
+      "matching_peaks": [
+        35.89388034069558
+      ]
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "category": "tactile",
+      "index": 4,
+      "start": 39,
+      "end": 39,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "category": "tactile",
+      "index": 5,
+      "start": 43,
+      "end": 43,
+      "matched": true,
+      "matching_peaks": [
+        42.40688282187018
+      ]
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 1,
+      "start": 9.6,
+      "end": 9.6,
+      "matched": true,
+      "matching_peaks": [
+        9.190570167879713,
+        10.058970498702994
+      ]
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 2,
+      "start": 18.4,
+      "end": 18.4,
+      "matched": true,
+      "matching_peaks": [
+        19.104807278112162
+      ]
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 3,
+      "start": 23,
+      "end": 23,
+      "matched": true,
+      "matching_peaks": [
+        23.881009097640202
+      ]
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 4,
+      "start": 28.9,
+      "end": 28.9,
+      "matched": true,
+      "matching_peaks": [
+        28.946677694109336
+      ]
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 5,
+      "start": 29.4,
+      "end": 29.4,
+      "matched": true,
+      "matching_peaks": [
+        28.946677694109336
+      ]
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 6,
+      "start": 33,
+      "end": 33,
+      "matched": true,
+      "matching_peaks": [
+        32.782112488578825
+      ]
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 7,
+      "start": 36,
+      "end": 36,
+      "matched": true,
+      "matching_peaks": [
+        35.89388034069558
+      ]
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 8,
+      "start": 38.7,
+      "end": 38.7,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 9,
+      "start": 39.2,
+      "end": 39.2,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 10,
+      "start": 43,
+      "end": 43,
+      "matched": true,
+      "matching_peaks": [
+        42.40688282187018
+      ]
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "category": "tactile",
+      "index": 1,
+      "start": 9.5,
+      "end": 9.5,
+      "matched": true,
+      "matching_peaks": [
+        9.190570167879713,
+        10.058970498702994
+      ]
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "category": "tactile",
+      "index": 2,
+      "start": 18.5,
+      "end": 18.5,
+      "matched": true,
+      "matching_peaks": [
+        19.104807278112162
+      ]
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "category": "tactile",
+      "index": 3,
+      "start": 36.5,
+      "end": 36.5,
+      "matched": true,
+      "matching_peaks": [
+        35.89388034069558
+      ]
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "category": "tactile",
+      "index": 4,
+      "start": 39,
+      "end": 39,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "category": "tactile",
+      "index": 5,
+      "start": 43,
+      "end": 43,
+      "matched": true,
+      "matching_peaks": [
+        42.40688282187018
+      ]
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 1,
+      "start": 7,
+      "end": 7,
+      "matched": true,
+      "matching_peaks": [
+        6.945017466567711
+      ]
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 2,
+      "start": 9,
+      "end": 9.5,
+      "matched": true,
+      "matching_peaks": [
+        9.115335424870121,
+        10.200494404021326
+      ]
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 3,
+      "start": 11.5,
+      "end": 11.5,
+      "matched": true,
+      "matching_peaks": [
+        11.213309451229117
+      ]
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 4,
+      "start": 12.7,
+      "end": 12.7,
+      "matched": true,
+      "matching_peaks": [
+        12.660188090097389
+      ]
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 5,
+      "start": 15,
+      "end": 15,
+      "matched": true,
+      "matching_peaks": [
+        15.336913572003697
+      ]
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 6,
+      "start": 17,
+      "end": 17,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 7,
+      "start": 21,
+      "end": 21,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 8,
+      "start": 23.6,
+      "end": 23.6,
+      "matched": true,
+      "matching_peaks": [
+        23.294746085779195,
+        24.09052933715675
+      ]
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 9,
+      "start": 28.7,
+      "end": 28.7,
+      "matched": true,
+      "matching_peaks": [
+        28.35882132181815
+      ]
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 10,
+      "start": 30,
+      "end": 30,
+      "matched": true,
+      "matching_peaks": [
+        30.312107484290323
+      ]
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 11,
+      "start": 36.6,
+      "end": 36.6,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "category": "tactile",
+      "index": 1,
+      "start": 7,
+      "end": 7,
+      "matched": true,
+      "matching_peaks": [
+        6.945017466567711
+      ]
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "category": "tactile",
+      "index": 2,
+      "start": 12,
+      "end": 12,
+      "matched": true,
+      "matching_peaks": [
+        11.213309451229117,
+        12.660188090097389
+      ]
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "category": "tactile",
+      "index": 3,
+      "start": 16,
+      "end": 16,
+      "matched": true,
+      "matching_peaks": [
+        15.336913572003697
+      ]
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "category": "tactile",
+      "index": 4,
+      "start": 22,
+      "end": 22,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "category": "tactile",
+      "index": 5,
+      "start": 24,
+      "end": 24,
+      "matched": true,
+      "matching_peaks": [
+        23.294746085779195,
+        24.09052933715675
+      ]
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 1,
+      "start": 7,
+      "end": 7,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 2,
+      "start": 9,
+      "end": 9.5,
+      "matched": true,
+      "matching_peaks": [
+        9.115335424870121,
+        10.200494404021326
+      ]
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 3,
+      "start": 11.5,
+      "end": 11.5,
+      "matched": true,
+      "matching_peaks": [
+        11.213309451229117
+      ]
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 4,
+      "start": 12.7,
+      "end": 12.7,
+      "matched": true,
+      "matching_peaks": [
+        12.660188090097389
+      ]
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 5,
+      "start": 15,
+      "end": 15,
+      "matched": true,
+      "matching_peaks": [
+        15.336913572003697
+      ]
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 6,
+      "start": 17,
+      "end": 17,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 7,
+      "start": 21,
+      "end": 21,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 8,
+      "start": 23.6,
+      "end": 23.6,
+      "matched": true,
+      "matching_peaks": [
+        23.294746085779195,
+        24.09052933715675
+      ]
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 9,
+      "start": 28.7,
+      "end": 28.7,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 10,
+      "start": 30,
+      "end": 30,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 11,
+      "start": 36.6,
+      "end": 36.6,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "category": "tactile",
+      "index": 1,
+      "start": 7,
+      "end": 7,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "category": "tactile",
+      "index": 2,
+      "start": 12,
+      "end": 12,
+      "matched": true,
+      "matching_peaks": [
+        11.213309451229117,
+        12.660188090097389
+      ]
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "category": "tactile",
+      "index": 3,
+      "start": 16,
+      "end": 16,
+      "matched": true,
+      "matching_peaks": [
+        15.336913572003697
+      ]
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "category": "tactile",
+      "index": 4,
+      "start": 22,
+      "end": 22,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "category": "tactile",
+      "index": 5,
+      "start": 24,
+      "end": 24,
+      "matched": true,
+      "matching_peaks": [
+        23.294746085779195,
+        24.09052933715675
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 1,
+      "start": 7.11,
+      "end": 7.7,
+      "matched": true,
+      "matching_peaks": [
+        8.393895385753057
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 2,
+      "start": 11,
+      "end": 11,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 3,
+      "start": 13,
+      "end": 13,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 4,
+      "start": 18,
+      "end": 18,
+      "matched": true,
+      "matching_peaks": [
+        17.728485944047407
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 5,
+      "start": 22.3,
+      "end": 22.3,
+      "matched": true,
+      "matching_peaks": [
+        22.431961806753858
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 6,
+      "start": 24,
+      "end": 24,
+      "matched": true,
+      "matching_peaks": [
+        23.300295812176593,
+        23.951546316243636
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 7,
+      "start": 26.9,
+      "end": 26.9,
+      "matched": true,
+      "matching_peaks": [
+        27.641965839290243
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 8,
+      "start": 29.55,
+      "end": 29.55,
+      "matched": true,
+      "matching_peaks": [
+        29.668078518609942
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 9,
+      "start": 30.11,
+      "end": 30.11,
+      "matched": true,
+      "matching_peaks": [
+        29.668078518609942,
+        30.75349602538836
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 10,
+      "start": 32,
+      "end": 35,
+      "matched": true,
+      "matching_peaks": [
+        34.3715543813164
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 11,
+      "start": 37,
+      "end": 37,
+      "matched": true,
+      "matching_peaks": [
+        36.3976670606361
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "category": "micro",
+      "index": 12,
+      "start": 45,
+      "end": 45,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "category": "tactile",
+      "index": 1,
+      "start": 13,
+      "end": 15,
+      "matched": true,
+      "matching_peaks": [
+        14.834039259304971
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "category": "tactile",
+      "index": 2,
+      "start": 18.5,
+      "end": 18.5,
+      "matched": true,
+      "matching_peaks": [
+        17.728485944047407
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "category": "tactile",
+      "index": 3,
+      "start": 24,
+      "end": 24,
+      "matched": true,
+      "matching_peaks": [
+        23.300295812176593,
+        23.951546316243636
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "category": "tactile",
+      "index": 4,
+      "start": 26,
+      "end": 26,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "category": "tactile",
+      "index": 5,
+      "start": 45,
+      "end": 45,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 1,
+      "start": 7.11,
+      "end": 7.7,
+      "matched": true,
+      "matching_peaks": [
+        8.393895385753057
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 2,
+      "start": 11,
+      "end": 11,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 3,
+      "start": 13,
+      "end": 13,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 4,
+      "start": 18,
+      "end": 18,
+      "matched": true,
+      "matching_peaks": [
+        17.728485944047407
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 5,
+      "start": 22.3,
+      "end": 22.3,
+      "matched": true,
+      "matching_peaks": [
+        22.431961806753858
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 6,
+      "start": 24,
+      "end": 24,
+      "matched": true,
+      "matching_peaks": [
+        23.300295812176593,
+        23.951546316243636
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 7,
+      "start": 26.9,
+      "end": 26.9,
+      "matched": true,
+      "matching_peaks": [
+        27.641965839290243
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 8,
+      "start": 29.55,
+      "end": 29.55,
+      "matched": true,
+      "matching_peaks": [
+        29.668078518609942
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 9,
+      "start": 30.11,
+      "end": 30.11,
+      "matched": true,
+      "matching_peaks": [
+        29.668078518609942,
+        30.75349602538836
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 10,
+      "start": 32,
+      "end": 35,
+      "matched": true,
+      "matching_peaks": [
+        34.3715543813164
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 11,
+      "start": 37,
+      "end": 37,
+      "matched": true,
+      "matching_peaks": [
+        36.3976670606361
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "category": "micro",
+      "index": 12,
+      "start": 45,
+      "end": 45,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "category": "tactile",
+      "index": 1,
+      "start": 13,
+      "end": 15,
+      "matched": true,
+      "matching_peaks": [
+        14.834039259304971
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "category": "tactile",
+      "index": 2,
+      "start": 18.5,
+      "end": 18.5,
+      "matched": true,
+      "matching_peaks": [
+        17.728485944047407
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "category": "tactile",
+      "index": 3,
+      "start": 24,
+      "end": 24,
+      "matched": true,
+      "matching_peaks": [
+        23.300295812176593,
+        23.951546316243636
+      ]
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "category": "tactile",
+      "index": 4,
+      "start": 26,
+      "end": 26,
+      "matched": false,
+      "matching_peaks": []
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "category": "tactile",
+      "index": 5,
+      "start": 45,
+      "end": 45,
+      "matched": false,
+      "matching_peaks": []
+    }
+  ],
+  "fixed_distance_sensitivity": [
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "tolerance_mm": 0.5,
+      "peak_count": 18,
+      "micro_total": 13,
+      "micro_matched": 10,
+      "tactile_total": 6,
+      "tactile_matched": 4,
+      "peaks_without_micro": 6
+    },
+    {
+      "knife": 1,
+      "height_percent": 30,
+      "tolerance_mm": 1.0,
+      "peak_count": 18,
+      "micro_total": 13,
+      "micro_matched": 11,
+      "tactile_total": 6,
+      "tactile_matched": 6,
+      "peaks_without_micro": 3
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "tolerance_mm": 0.5,
+      "peak_count": 16,
+      "micro_total": 13,
+      "micro_matched": 10,
+      "tactile_total": 6,
+      "tactile_matched": 4,
+      "peaks_without_micro": 5
+    },
+    {
+      "knife": 1,
+      "height_percent": 40,
+      "tolerance_mm": 1.0,
+      "peak_count": 16,
+      "micro_total": 13,
+      "micro_matched": 11,
+      "tactile_total": 6,
+      "tactile_matched": 6,
+      "peaks_without_micro": 3
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "tolerance_mm": 0.5,
+      "peak_count": 11,
+      "micro_total": 10,
+      "micro_matched": 5,
+      "tactile_total": 5,
+      "tactile_matched": 1,
+      "peaks_without_micro": 6
+    },
+    {
+      "knife": 2,
+      "height_percent": 30,
+      "tolerance_mm": 1.0,
+      "peak_count": 11,
+      "micro_total": 10,
+      "micro_matched": 8,
+      "tactile_total": 5,
+      "tactile_matched": 4,
+      "peaks_without_micro": 2
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "tolerance_mm": 0.5,
+      "peak_count": 11,
+      "micro_total": 10,
+      "micro_matched": 5,
+      "tactile_total": 5,
+      "tactile_matched": 1,
+      "peaks_without_micro": 6
+    },
+    {
+      "knife": 2,
+      "height_percent": 40,
+      "tolerance_mm": 1.0,
+      "peak_count": 11,
+      "micro_total": 10,
+      "micro_matched": 8,
+      "tactile_total": 5,
+      "tactile_matched": 4,
+      "peaks_without_micro": 2
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "tolerance_mm": 0.5,
+      "peak_count": 16,
+      "micro_total": 11,
+      "micro_matched": 8,
+      "tactile_total": 5,
+      "tactile_matched": 2,
+      "peaks_without_micro": 7
+    },
+    {
+      "knife": 3,
+      "height_percent": 30,
+      "tolerance_mm": 1.0,
+      "peak_count": 16,
+      "micro_total": 11,
+      "micro_matched": 9,
+      "tactile_total": 5,
+      "tactile_matched": 4,
+      "peaks_without_micro": 5
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "tolerance_mm": 0.5,
+      "peak_count": 13,
+      "micro_total": 11,
+      "micro_matched": 5,
+      "tactile_total": 5,
+      "tactile_matched": 1,
+      "peaks_without_micro": 7
+    },
+    {
+      "knife": 3,
+      "height_percent": 40,
+      "tolerance_mm": 1.0,
+      "peak_count": 13,
+      "micro_total": 11,
+      "micro_matched": 6,
+      "tactile_total": 5,
+      "tactile_matched": 3,
+      "peaks_without_micro": 5
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "tolerance_mm": 0.5,
+      "peak_count": 16,
+      "micro_total": 12,
+      "micro_matched": 6,
+      "tactile_total": 5,
+      "tactile_matched": 2,
+      "peaks_without_micro": 11
+    },
+    {
+      "knife": 4,
+      "height_percent": 30,
+      "tolerance_mm": 1.0,
+      "peak_count": 16,
+      "micro_total": 12,
+      "micro_matched": 10,
+      "tactile_total": 5,
+      "tactile_matched": 3,
+      "peaks_without_micro": 5
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "tolerance_mm": 0.5,
+      "peak_count": 15,
+      "micro_total": 12,
+      "micro_matched": 6,
+      "tactile_total": 5,
+      "tactile_matched": 2,
+      "peaks_without_micro": 10
+    },
+    {
+      "knife": 4,
+      "height_percent": 40,
+      "tolerance_mm": 1.0,
+      "peak_count": 15,
+      "micro_total": 12,
+      "micro_matched": 10,
+      "tactile_total": 5,
+      "tactile_matched": 3,
+      "peaks_without_micro": 4
+    }
+  ],
+  "inventory_micro": {
+    "1": [
+      [
+        7,
+        7
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10.7,
+        10.7
+      ],
+      [
+        11.6,
+        12
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        16,
+        16
+      ],
+      [
+        17.5,
+        17.5
+      ],
+      [
+        22,
+        22
+      ],
+      [
+        25,
+        25
+      ],
+      [
+        26,
+        26
+      ],
+      [
+        28,
+        30
+      ],
+      [
+        32,
+        32
+      ],
+      [
+        37,
+        37
+      ]
+    ],
+    "2": [
+      [
+        9.6,
+        9.6
+      ],
+      [
+        18.4,
+        18.4
+      ],
+      [
+        23,
+        23
+      ],
+      [
+        28.9,
+        28.9
+      ],
+      [
+        29.4,
+        29.4
+      ],
+      [
+        33,
+        33
+      ],
+      [
+        36,
+        36
+      ],
+      [
+        38.7,
+        38.7
+      ],
+      [
+        39.2,
+        39.2
+      ],
+      [
+        43,
+        43
+      ]
+    ],
+    "3": [
+      [
+        7,
+        7
+      ],
+      [
+        9,
+        9.5
+      ],
+      [
+        11.5,
+        11.5
+      ],
+      [
+        12.7,
+        12.7
+      ],
+      [
+        15,
+        15
+      ],
+      [
+        17,
+        17
+      ],
+      [
+        21,
+        21
+      ],
+      [
+        23.6,
+        23.6
+      ],
+      [
+        28.7,
+        28.7
+      ],
+      [
+        30,
+        30
+      ],
+      [
+        36.6,
+        36.6
+      ]
+    ],
+    "4": [
+      [
+        7.11,
+        7.7
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        18,
+        18
+      ],
+      [
+        22.3,
+        22.3
+      ],
+      [
+        24,
+        24
+      ],
+      [
+        26.9,
+        26.9
+      ],
+      [
+        29.55,
+        29.55
+      ],
+      [
+        30.11,
+        30.11
+      ],
+      [
+        32,
+        35
+      ],
+      [
+        37,
+        37
+      ],
+      [
+        45,
+        45
+      ]
+    ]
+  },
+  "inventory_tactile": {
+    "1": [
+      [
+        7,
+        7
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        17.5,
+        17.5
+      ],
+      [
+        25,
+        25
+      ],
+      [
+        26,
+        26
+      ]
+    ],
+    "2": [
+      [
+        9.5,
+        9.5
+      ],
+      [
+        18.5,
+        18.5
+      ],
+      [
+        36.5,
+        36.5
+      ],
+      [
+        39,
+        39
+      ],
+      [
+        43,
+        43
+      ]
+    ],
+    "3": [
+      [
+        7,
+        7
+      ],
+      [
+        12,
+        12
+      ],
+      [
+        16,
+        16
+      ],
+      [
+        22,
+        22
+      ],
+      [
+        24,
+        24
+      ]
+    ],
+    "4": [
+      [
+        13,
+        15
+      ],
+      [
+        18.5,
+        18.5
+      ],
+      [
+        24,
+        24
+      ],
+      [
+        26,
+        26
+      ],
+      [
+        45,
+        45
+      ]
+    ]
+  }
+}
